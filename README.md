@@ -1,3 +1,5 @@
+<h1 align="center">unhidden: a Steam account switcher without the eight-account limit</h1>
+
 <p align="center">
   <img src=".github/assets/banner.png" alt="unhidden: Steam's switcher shows 8 accounts. This shows all of them." width="100%">
 </p>
@@ -216,6 +218,14 @@ harness/              End-to-end test and the fake Steam
 ```
 
 Built with [Tauri](https://tauri.app). Set in [Geist](https://vercel.com/font).
+
+## More from Kh8da
+
+- [Lyric Status](https://github.com/Kh8da/lyric-status): live song lyrics on your Discord profile
+- [Snap](https://github.com/Kh8da/Snap): a tiny screenshot tool for Windows
+- [Lurk](https://github.com/Kh8da/lurk): watches Twitch for you and claims the drops
+- [freezetime](https://github.com/Kh8da/freezetime): pauses your music when a CS2 round goes live
+- [BestMessageLogger](https://github.com/Kh8da/BestMessageLogger): a Vencord plugin that shows deleted and edited Discord messages
 
 ## License
 
