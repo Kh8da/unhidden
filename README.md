@@ -17,8 +17,8 @@
 Steam's account switcher stops at eight. Sign in to a ninth and one of the others drops off the list. It's still
 saved on your PC, sign-in and all; Steam just won't show it until you log out of something else.
 
-**unhidden** lists every account Steam has saved and switches to any of them in one click. No passwords, no
-logging out, nothing to install.
+**unhidden** lists every account Steam has saved and switches to any of them in one click. You don't type
+a password or log out, and there's nothing to install.
 
 <p align="center">
   <img src=".github/assets/demo.gif" alt="Scrolling to an account Steam hides and switching to it" width="360">
@@ -71,7 +71,7 @@ then double-click it. On Steam Deck, do this in Desktop Mode.
   trading. These stay in unhidden; Steam never sees them.
 - **Search.** Start typing anywhere. It matches Steam names, login names, nicknames and notes.
 - **Forget.** Removes an account from Steam's saved list on this PC, after asking.
-- **Small and quiet.** 3.5 MB on Windows. No installer, no background process, no network access, no telemetry.
+- **Small.** 3.5 MB on Windows, with no installer and no background process. It doesn't go online or send telemetry.
 
 ### Keyboard
 
@@ -109,13 +109,13 @@ for that password, and the account is back to one click after you sign in with "
 | Closing Steam | `steam.exe -shutdown` | `SIGTERM`, then `SIGKILL` | `SIGTERM`, then `SIGKILL` |
 | Starting Steam | `steam.exe` | `steam`, `flatpak run` or `snap run` | `open -a Steam` |
 
-### Careful by design
+### How it protects your files
 
 - Steam isn't closed until every file it's about to change has been read and checked. If anything looks wrong,
   nothing happens and you're told why.
 - Before a file is changed, the previous version is copied next to it as `<file>.unhidden-backup`. The new
   version replaces it in one step, so a crash can't leave Steam with a half-written file.
-- A file unhidden can't fully read is left exactly as it was. It never guesses.
+- A file unhidden can't fully read is left exactly as it was.
 - In `config.vdf`, only that one setting is changed. Every other byte stays the same.
 
 ## FAQ
